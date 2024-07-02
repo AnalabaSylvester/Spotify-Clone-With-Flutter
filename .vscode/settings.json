@@ -1,9 +1,18 @@
 {
-       "cSpell.words": [
-              "Appbar",
-              "cupertino",
-              "Satoshi",
-              "Signin",
-              "Signup"
-       ]
+  "cSpell.words": [
+    "Appbar",
+    "cupertino",
+    "Satoshi",
+    "Signin",
+    "Signup"
+  ],
+  "task.allowAutomaticTasks": true,
+  "debug.openDebug": "neverOpen",
+  "terminal.integrated.inheritEnv": false,
+  "tasks": {
+    "label": "lint on open",
+    "type": "shell",
+    "command": "npm run lint",
+    "runOn": "folderOpen"
+  }
 }
